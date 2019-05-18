@@ -31,20 +31,22 @@ achievements:<br>
 
 ### Инфа об ачивках<br>
 {<br>
-achievements:[<br>
+authors:
+[<br>
 {<br>
-"id":"string",<br>
+"author_name":"",
+"achievements":[
+{"id":"string",<br>
 "name":"string",<br>
 "description":"string",<br>
 "cost":int,<br>
-"author":"string",<br>
 "icon":"string_url_link",<br>
-"creation_date":"string(unix timestamp)"<br>
-},<br>
-...<br>
+"creation_date":"string(unix timestamp)"},
+....
 ]<br>
 }<br>
-
+]<br>
+}<br>
 
 
 
