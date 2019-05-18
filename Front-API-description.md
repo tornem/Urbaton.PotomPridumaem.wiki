@@ -21,7 +21,8 @@ achievements:<br>
 [{<br>
 "id":"string",<br>
 "name":"string",<br>
-"cost":int<br>
+"cost":int<br>,
+"icon":"string_url_link",<br>
 },<br>
 ...<br>
 ]<br>
