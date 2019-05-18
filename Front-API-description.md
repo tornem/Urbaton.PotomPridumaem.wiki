@@ -1,53 +1,48 @@
 
-Список пользователей + рейтинг
+### Список пользователей + рейтинг
 
-[{
-"user_id":long,
-"username":"string",
-"ratio":int},
-...
+[{<br>
+"user_id":long,<br>
+"username":"string",<br>
+"ratio":int},<br>
+...<br>
 ]
-Инфа о пользователе
 
-{
-"user_id":long,
-"username":"string",
-"first_name":"string",
-"last_name":"string",
-"data_reg":"string(unix timestamp)",
-"ratio":int,
-achievements:
-[{
-"id":"string",
-"name":"string",
-"cost":int
-},
-...
-]
-}
+### Инфа о пользователе<br>
 
-Инфа об ачивке
-{
-"id":"string",
-"name":"string",
-"description":"string",
-"cost":int,
-"author":"string",
-"icon":"string_url_link",
-"creation_date":"string(unix timestamp)"
-}
+{<br>
+"user_id":long,<br>
+"username":"string",<br>
+"first_name":"string",<br>
+"last_name":"string",<br>
+"data_reg":"string(unix timestamp)",<br>
+"ratio":int,<br>
+achievements:<br>
+[{<br>
+"id":"string",<br>
+"name":"string",<br>
+"cost":int<br>
+},<br>
+...<br>
+]<br>
+}<br>
 
-Список ачивок
-{
-achievements:[
-{
-"id":"string",
-"name":"string",
-"author":"string",
-"icon":"string_url_link"
-},
-...
-]
-}
+### Инфа об ачивках<br>
+{<br>
+achievements:[<br>
+{<br>
+"id":"string",<br>
+"name":"string",<br>
+"description":"string",<br>
+"cost":int,<br>
+"author":"string",<br>
+"icon":"string_url_link",<br>
+"creation_date":"string(unix timestamp)"<br>
+},<br>
+...<br>
+]<br>
+}<br>
+
+
 
 
