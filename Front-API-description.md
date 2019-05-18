@@ -15,14 +15,15 @@
 "username":"string",<br>
 "first_name":"string",<br>
 "last_name":"string",<br>
-"data_reg":"string(unix timestamp)",<br>
+"date_reg":"string(unix timestamp)",<br>
 "ratio":int,<br>
 achievements:<br>
 [{<br>
 "id":"string",<br>
 "name":"string",<br>
 "cost":int<br>,
-"icon":"string_url_link",<br>
+"date":"string(unix timestamp)",<br>
+"icon":"string_url_link"<br>
 },<br>
 ...<br>
 ]<br>
