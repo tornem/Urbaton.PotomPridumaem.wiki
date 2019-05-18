@@ -34,8 +34,8 @@ achievements:<br>
 authors:
 [<br>
 {<br>
-"author_name":"",
-"achievements":[
+"author_name":"",<br>
+"achievements":[<br>
 {"id":"string",<br>
 "name":"string",<br>
 "description":"string",<br>
